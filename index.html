@@ -1,0 +1,2023 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shamrock Links | Premium Irish Golf Tours — Kildare & Donegal</title>
+  <meta name="description" content="Shamrock Links offers premium all-inclusive Irish golf tours. 5 nights, 4 rounds at Carton House, Portsalon, Rosapenna & Nairne Portnoo. Dublin-based, US-focused."/>
+  <meta property="og:title" content="Shamrock Links | Premium Irish Golf Tours"/>
+  <meta property="og:description" content="5 nights. 4 rounds. The ancient links of Donegal and Kildare, fully all-inclusive. The golf trip of a lifetime."/>
+  <meta property="og:type" content="website"/>
+  <meta name="theme-color" content="#060f09"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <style>
+    /* ── CUSTOM PROPERTIES ────────────────────────────────── */
+    :root {
+      --green-deep: #060f09;
+      --green-dark: #0a2218;
+      --green-mid:  #0d2b1a;
+      --green-body: #1a3d28;
+      --gold:       #c9a84c;
+      --gold-light: #dfc278;
+      --cream:      #f7f2e8;
+      --stone:      #b8a98a;
+      --radius: 3px;
+      --trans: 0.4s cubic-bezier(.4,0,.2,1);
+    }
+
+    /* ── GLOBAL RESETS ────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Poppins', sans-serif; font-weight: 300; overflow-x: hidden; line-height: 1.7; background: var(--green-deep); color: var(--cream); }
+    img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    a { text-decoration: none; color: inherit; }
+
+    /* ── UTILITY ──────────────────────────────────────────── */
+    .section-tag {
+      font-size: .7rem;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      display: block;
+      margin-bottom: .8rem;
+      font-weight: 500;
+    }
+    .divider {
+      width: 48px;
+      height: 1px;
+      background: var(--gold);
+      margin: 1.4rem 0;
+    }
+    .divider.center { margin: 1.4rem auto; }
+    .btn-gold {
+      background: var(--gold);
+      color: var(--green-deep);
+      padding: .85rem 2rem;
+      font-size: .75rem;
+      font-weight: 600;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+      border: none;
+      border-radius: var(--radius);
+      cursor: pointer;
+      display: inline-block;
+      font-family: 'Poppins', sans-serif;
+      transition: background var(--trans), transform var(--trans);
+    }
+    .btn-gold:hover { background: var(--gold-light); transform: translateY(-2px); }
+    .btn-ghost {
+      background: transparent;
+      color: var(--cream);
+      padding: .85rem 2rem;
+      border: 1px solid rgba(255,255,255,.38);
+      border-radius: var(--radius);
+      display: inline-block;
+      font-size: .75rem;
+      font-weight: 500;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      font-family: 'Poppins', sans-serif;
+      transition: border-color var(--trans), background var(--trans);
+    }
+    .btn-ghost:hover { border-color: var(--gold); background: rgba(201,168,76,.08); }
+
+    /* ── SCROLL REVEAL ────────────────────────────────────── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(36px);
+      transition: opacity .8s ease, transform .8s ease;
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: .15s; }
+    .reveal-delay-2 { transition-delay: .3s; }
+    .reveal-delay-3 { transition-delay: .45s; }
+
+    /* ── NAV ──────────────────────────────────────────────── */
+    #navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 200;
+      padding: 0 5vw;
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid transparent;
+      transition: background var(--trans), border-color var(--trans);
+    }
+    #navbar.scrolled {
+      background: rgba(6,15,9,.94);
+      backdrop-filter: blur(14px);
+      border-bottom-color: var(--gold);
+    }
+    .nav-logo { font-family: 'Lora', serif; font-size: 1.2rem; letter-spacing: .03em; }
+    .logo-shamrock { color: var(--gold); }
+    .logo-links { color: var(--cream); }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2.2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: .68rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: rgba(247,242,232,.78);
+      font-weight: 400;
+      transition: color var(--trans);
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta {
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      padding: .5rem 1.3rem;
+      font-size: .68rem;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+      font-weight: 500;
+      border-radius: var(--radius);
+      transition: background var(--trans), color var(--trans);
+    }
+    .nav-cta:hover { background: var(--gold); color: var(--green-deep); }
+    .nav-hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+      background: none;
+      border: none;
+    }
+    .nav-hamburger span {
+      display: block;
+      width: 24px;
+      height: 1.5px;
+      background: var(--cream);
+      transition: transform var(--trans), opacity var(--trans);
+    }
+
+    /* Mobile nav overlay */
+    #mobileNav {
+      position: fixed;
+      inset: 0;
+      z-index: 199;
+      background: var(--green-deep);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity var(--trans);
+    }
+    #mobileNav.open { opacity: 1; pointer-events: all; }
+    .mobile-close {
+      position: absolute;
+      top: 1.5rem; right: 5vw;
+      font-size: 2rem;
+      cursor: pointer;
+      color: var(--stone);
+      line-height: 1;
+      background: none;
+      border: none;
+    }
+    #mobileNav a {
+      font-family: 'Lora', serif;
+      font-size: 1.7rem;
+      color: var(--cream);
+      transition: color var(--trans);
+    }
+    #mobileNav a:hover { color: var(--gold); }
+    .mobile-cta {
+      margin-top: .5rem;
+      background: var(--gold) !important;
+      color: var(--green-deep) !important;
+      padding: .85rem 2.5rem !important;
+      font-family: 'Poppins', sans-serif !important;
+      font-size: .78rem !important;
+      letter-spacing: .13em !important;
+      text-transform: uppercase !important;
+      font-weight: 600 !important;
+      border-radius: var(--radius) !important;
+    }
+
+    /* ── HERO ─────────────────────────────────────────────── */
+    #hero {
+      position: relative;
+      height: 100vh;
+      min-height: 620px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(
+        170deg,
+        rgba(6,15,9,.97) 0%,
+        rgba(6,15,9,.68) 28%,
+        rgba(6,15,9,.15) 58%,
+        rgba(6,15,9,.35) 100%
+      );
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      padding: 0 5vw;
+      max-width: 920px;
+      width: 100%;
+      animation: fadeUp .9s ease both;
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(32px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .hero-eyebrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1.4rem;
+      margin-bottom: 1.8rem;
+    }
+    .eyebrow-line {
+      flex: 1;
+      max-width: 64px;
+      height: 1px;
+      background: var(--gold);
+      opacity: .55;
+    }
+    .eyebrow-text {
+      font-size: .6rem;
+      letter-spacing: .3em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+    .hero-h1 {
+      font-family: 'Lora', serif;
+      font-size: clamp(2.8rem, 6.5vw, 4.6rem);
+      font-weight: 400;
+      line-height: 1.15;
+      color: var(--cream);
+      margin-bottom: 1.4rem;
+    }
+    .hero-h1 em {
+      font-style: italic;
+      color: var(--gold);
+    }
+    .hero-subtitle {
+      font-family: 'Lora', serif;
+      font-style: italic;
+      font-size: clamp(.95rem, 2vw, 1.2rem);
+      color: var(--stone);
+      margin-bottom: 2.8rem;
+      line-height: 1.65;
+    }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 0;
+      margin-bottom: 3rem;
+      border: 1px solid rgba(201,168,76,.22);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .hero-stat {
+      padding: .9rem .5rem;
+      text-align: center;
+      border-right: 1px solid rgba(201,168,76,.22);
+    }
+    .hero-stat:last-child { border-right: none; }
+    .hero-stat-number {
+      display: block;
+      font-family: 'Lora', serif;
+      font-size: 1.3rem;
+      color: var(--gold);
+      font-weight: 500;
+      line-height: 1.2;
+    }
+    .hero-stat-label {
+      display: block;
+      font-size: .55rem;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      color: var(--stone);
+      margin-top: .2rem;
+    }
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1.2rem;
+      flex-wrap: wrap;
+    }
+    .hero-scroll {
+      position: absolute;
+      bottom: 2.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: .6rem;
+    }
+    .hero-scroll-label {
+      font-size: .55rem;
+      letter-spacing: .25em;
+      text-transform: uppercase;
+      color: var(--stone);
+    }
+    .hero-scroll-line {
+      width: 1px;
+      height: 40px;
+      background: var(--gold);
+      animation: scrollPulse 2s ease infinite;
+    }
+    @keyframes scrollPulse {
+      0%, 100% { opacity: 1; transform: scaleY(1); transform-origin: top; }
+      50%       { opacity: .3; transform: scaleY(.55); transform-origin: top; }
+    }
+
+    /* ── GOLD BAND ────────────────────────────────────────── */
+    .gold-band {
+      background: var(--gold);
+      padding: 1.2rem 5vw;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0;
+    }
+    .gold-band-item {
+      font-size: .67rem;
+      font-weight: 500;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      color: var(--green-deep);
+      padding: .3rem 1.8rem;
+      white-space: nowrap;
+    }
+    .gold-band-dot {
+      width: 4px;
+      height: 4px;
+      background: var(--green-deep);
+      border-radius: 50%;
+      opacity: .4;
+      flex-shrink: 0;
+    }
+
+    /* ── SECTION COMMON ───────────────────────────────────── */
+    .section-header {
+      text-align: center;
+      margin-bottom: 4.5rem;
+    }
+    .section-h2 {
+      font-family: 'Lora', serif;
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+      font-weight: 400;
+      color: var(--cream);
+      line-height: 1.25;
+      margin-top: .4rem;
+    }
+    .section-h2 em { font-style: italic; color: var(--gold); }
+
+    /* ── ABOUT ────────────────────────────────────────────── */
+    #about {
+      background: var(--green-mid);
+      padding: 8rem 5vw;
+    }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+    .about-image-wrap {
+      position: relative;
+      aspect-ratio: 3/4;
+      overflow: hidden;
+      border-radius: var(--radius);
+    }
+    .about-badge {
+      position: absolute;
+      bottom: 2rem;
+      right: -1rem;
+      width: 130px;
+      height: 130px;
+      background: var(--gold);
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1rem;
+    }
+    .about-badge-num {
+      font-family: 'Lora', serif;
+      font-size: 2.8rem;
+      font-weight: 500;
+      color: var(--green-deep);
+      line-height: 1;
+    }
+    .about-badge-text {
+      font-size: .48rem;
+      font-weight: 600;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+      color: var(--green-deep);
+      line-height: 1.35;
+      margin-top: .3rem;
+    }
+    .about-h2 {
+      font-family: 'Lora', serif;
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      font-weight: 400;
+      color: var(--cream);
+      line-height: 1.28;
+      margin-bottom: .5rem;
+    }
+    .about-h2 em { font-style: italic; color: var(--gold); }
+    .about-body p {
+      font-size: .95rem;
+      line-height: 1.85;
+      color: var(--stone);
+      margin-bottom: 1.1rem;
+    }
+    .about-stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      border-top: 1px solid rgba(201,168,76,.25);
+      margin-top: 2.5rem;
+      padding-top: 1.8rem;
+    }
+    .about-stat { padding-right: 1rem; border-right: 1px solid rgba(201,168,76,.15); }
+    .about-stat:last-child { border-right: none; }
+    .about-stat-num {
+      display: block;
+      font-family: 'Lora', serif;
+      font-size: 1.35rem;
+      color: var(--gold);
+      font-weight: 500;
+      line-height: 1.2;
+    }
+    .about-stat-label {
+      display: block;
+      font-size: .57rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--stone);
+      margin-top: .2rem;
+      line-height: 1.4;
+    }
+
+    /* ── ITINERARY ────────────────────────────────────────── */
+    #itinerary {
+      background: var(--green-deep);
+      padding: 8rem 5vw;
+    }
+    .itinerary-inner {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .timeline {
+      position: relative;
+    }
+    .timeline-spine {
+      position: absolute;
+      left: 89px;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: rgba(201,168,76,.18);
+    }
+    .day {
+      display: grid;
+      grid-template-columns: 90px 2px 1fr;
+      padding-bottom: 4rem;
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity .75s ease, transform .75s ease;
+    }
+    .day.visible { opacity: 1; transform: translateY(0); }
+    .day-left {
+      padding-right: 1.5rem;
+      text-align: right;
+      padding-top: .35rem;
+    }
+    .day-label {
+      display: block;
+      font-size: .55rem;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--stone);
+      margin-bottom: .1rem;
+    }
+    .day-number {
+      display: block;
+      font-family: 'Lora', serif;
+      font-size: 3.5rem;
+      color: rgba(201,168,76,.13);
+      line-height: 1;
+      font-weight: 500;
+    }
+    .day-spine { position: relative; flex-shrink: 0; }
+    .day-dot {
+      width: 9px;
+      height: 9px;
+      background: var(--gold);
+      border-radius: 50%;
+      position: absolute;
+      left: 50%;
+      top: .5rem;
+      transform: translateX(-50%);
+    }
+    .day-content { padding-left: 2rem; padding-bottom: 1rem; }
+    .day-subtitle {
+      font-size: .62rem;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 500;
+      display: block;
+      margin-bottom: .5rem;
+    }
+    .day-title {
+      font-family: 'Lora', serif;
+      font-size: 1.45rem;
+      font-weight: 400;
+      color: var(--cream);
+      margin-bottom: .85rem;
+    }
+    .day-desc {
+      font-size: .88rem;
+      line-height: 1.82;
+      color: var(--stone);
+      margin-bottom: 1.2rem;
+    }
+    .day-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      margin-bottom: 1.4rem;
+    }
+    .day-tag {
+      font-size: .58rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      border: 1px solid rgba(201,168,76,.32);
+      color: var(--gold);
+      padding: .28rem .85rem;
+      border-radius: 2px;
+    }
+    .day-image {
+      aspect-ratio: 16/9;
+      overflow: hidden;
+      border-radius: var(--radius);
+    }
+    .day-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .7s ease;
+    }
+    .day-image:hover img { transform: scale(1.04); }
+
+    /* ── COURSES ──────────────────────────────────────────── */
+    #courses {
+      background: var(--green-body);
+      padding: 8rem 0;
+    }
+    #courses .section-header { padding: 0 5vw; }
+    .courses-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1px;
+      background: rgba(201,168,76,.1);
+    }
+    .course-card {
+      position: relative;
+      overflow: hidden;
+      background: var(--green-body);
+      cursor: pointer;
+    }
+    .course-image-wrap {
+      position: relative;
+      aspect-ratio: 16/9;
+      overflow: hidden;
+    }
+    .course-image-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .6s ease;
+    }
+    .course-card:hover .course-image-wrap img { transform: scale(1.04); }
+    .course-border-left {
+      position: absolute;
+      left: 0; top: 0;
+      width: 3px;
+      height: 0;
+      background: var(--gold);
+      transition: height .4s ease;
+      z-index: 3;
+    }
+    .course-card:hover .course-border-left { height: 100%; }
+    .course-body { padding: 1.8rem 2rem 2rem; }
+    .course-number {
+      font-family: 'Lora', serif;
+      font-size: 2.6rem;
+      color: rgba(201,168,76,.14);
+      line-height: 1;
+      margin-bottom: .3rem;
+    }
+    .course-name {
+      font-family: 'Lora', serif;
+      font-size: 1.7rem;
+      font-weight: 400;
+      color: var(--cream);
+      margin-bottom: .3rem;
+    }
+    .course-location {
+      font-size: .63rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 500;
+      margin-bottom: .5rem;
+    }
+    .course-meta {
+      font-size: .6rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--stone);
+    }
+    .course-desc {
+      font-size: .85rem;
+      line-height: 1.78;
+      color: var(--stone);
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height .5s ease, opacity .4s ease, margin-top .3s ease;
+    }
+    .course-card:hover .course-desc {
+      max-height: 220px;
+      opacity: .85;
+      margin-top: 1rem;
+    }
+
+    /* ── CULTURE ──────────────────────────────────────────── */
+    #culture {
+      background: var(--green-mid);
+      padding: 8rem 5vw;
+    }
+    .culture-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5.5rem;
+      align-items: center;
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+    .culture-h2 {
+      font-family: 'Lora', serif;
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      font-weight: 400;
+      color: var(--cream);
+      line-height: 1.28;
+      margin-bottom: 1rem;
+    }
+    .culture-h2 em { font-style: italic; color: var(--gold); }
+    .culture-intro {
+      font-size: .9rem;
+      line-height: 1.85;
+      color: var(--stone);
+      margin-bottom: 2rem;
+    }
+    .culture-pillars { display: flex; flex-direction: column; }
+    .culture-pillar {
+      display: grid;
+      grid-template-columns: 36px 1fr;
+      gap: 1.2rem;
+      align-items: start;
+      padding: 1.2rem 0;
+      border-top: 1px solid rgba(201,168,76,.14);
+    }
+    .culture-pillar:last-child { border-bottom: 1px solid rgba(201,168,76,.14); }
+    .culture-pillar-num {
+      font-family: 'Lora', serif;
+      font-size: 1.05rem;
+      color: var(--gold);
+      font-style: italic;
+      padding-top: .05rem;
+    }
+    .culture-pillar-title {
+      font-family: 'Lora', serif;
+      font-size: 1rem;
+      color: var(--cream);
+      font-weight: 400;
+      margin-bottom: .25rem;
+    }
+    .culture-pillar-desc {
+      font-size: .82rem;
+      line-height: 1.72;
+      color: var(--stone);
+    }
+    .culture-images { position: relative; }
+    .culture-main {
+      aspect-ratio: 3/4;
+      overflow: hidden;
+      border-radius: var(--radius);
+    }
+    .culture-accent {
+      position: absolute;
+      bottom: -2rem;
+      left: -2rem;
+      width: 58%;
+      aspect-ratio: 4/3;
+      overflow: hidden;
+      border: 4px solid var(--green-mid);
+      border-radius: var(--radius);
+      box-shadow: 0 16px 48px rgba(0,0,0,.52);
+    }
+
+    /* ── GUINNESS ─────────────────────────────────────────── */
+    #guinness {
+      position: relative;
+      background: #050505;
+      padding: 8rem 5vw;
+      overflow: hidden;
+    }
+    .guinness-rule {
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+    .guinness-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+    .guinness-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: .22;
+      filter: contrast(1.1);
+    }
+    .guinness-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .guinness-shamrock {
+      font-size: 3.5rem;
+      color: rgba(201,168,76,.4);
+      margin-bottom: 1.5rem;
+      line-height: 1;
+    }
+    .guinness-h2 {
+      font-family: 'Lora', serif;
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+      font-weight: 400;
+      color: var(--cream);
+      margin-bottom: 1.5rem;
+      line-height: 1.25;
+    }
+    .guinness-h2 em { font-style: italic; color: var(--gold); }
+    .guinness-body {
+      font-size: .9rem;
+      line-height: 1.85;
+      color: var(--stone);
+      margin-bottom: 2rem;
+    }
+    .guinness-quote {
+      font-family: 'Lora', serif;
+      font-style: italic;
+      font-size: 1.12rem;
+      color: var(--gold);
+      padding: 1.5rem 0;
+      border-top: 1px solid rgba(201,168,76,.3);
+      border-bottom: 1px solid rgba(201,168,76,.3);
+      margin-bottom: 2.8rem;
+      line-height: 1.72;
+    }
+    .guinness-steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+    }
+    .guinness-step-num {
+      display: block;
+      font-family: 'Lora', serif;
+      font-size: 2.1rem;
+      color: var(--gold);
+      font-weight: 500;
+      line-height: 1;
+      margin-bottom: .4rem;
+    }
+    .guinness-step-label {
+      font-size: .66rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--stone);
+      line-height: 1.45;
+    }
+
+    /* ── INCLUSIONS ───────────────────────────────────────── */
+    #inclusions {
+      background: var(--green-deep);
+      padding: 8rem 0;
+    }
+    #inclusions .section-header { padding: 0 5vw; }
+    .inclusions-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      background: rgba(201,168,76,.12);
+    }
+    .inclusion-cell {
+      background: var(--green-deep);
+      padding: 3rem 2rem;
+      text-align: center;
+      transition: background var(--trans);
+    }
+    .inclusion-cell:hover { background: var(--green-dark); }
+    .inclusion-icon {
+      font-size: 1.3rem;
+      color: var(--gold);
+      margin-bottom: 1rem;
+      line-height: 1;
+    }
+    .inclusion-title {
+      font-family: 'Lora', serif;
+      font-size: 1rem;
+      color: var(--cream);
+      margin-bottom: .5rem;
+    }
+    .inclusion-body {
+      font-size: .78rem;
+      line-height: 1.72;
+      color: var(--stone);
+    }
+
+    /* ── TESTIMONIALS ─────────────────────────────────────── */
+    #testimonials {
+      background: var(--green-mid);
+      padding: 8rem 5vw;
+    }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+    .testimonial-card {
+      position: relative;
+      background: var(--green-dark);
+      border: 1px solid rgba(201,168,76,.12);
+      border-radius: var(--radius);
+      padding: 2.5rem 2rem 2rem;
+      transition: border-color var(--trans), transform var(--trans);
+    }
+    .testimonial-card:hover {
+      border-color: rgba(201,168,76,.38);
+      transform: translateY(-4px);
+    }
+    .t-quote-mark {
+      position: absolute;
+      top: .5rem;
+      left: 1.5rem;
+      font-family: 'Lora', serif;
+      font-size: 6rem;
+      color: rgba(201,168,76,.18);
+      line-height: 1;
+      pointer-events: none;
+      user-select: none;
+    }
+    .t-stars {
+      color: var(--gold);
+      font-size: .85rem;
+      letter-spacing: .1em;
+      margin-bottom: 1.2rem;
+    }
+    .t-text {
+      font-family: 'Lora', serif;
+      font-style: italic;
+      font-size: .92rem;
+      line-height: 1.82;
+      color: var(--cream);
+      margin-bottom: 1.5rem;
+    }
+    .t-name {
+      font-size: .63rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 500;
+    }
+    .t-detail {
+      font-size: .73rem;
+      color: var(--stone);
+      margin-top: .2rem;
+    }
+
+    /* ── PRICING ──────────────────────────────────────────── */
+    #pricing {
+      background: var(--green-body);
+      padding: 8rem 5vw;
+    }
+    .pricing-inner {
+      max-width: 740px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .pricing-card {
+      border: 1px solid var(--gold);
+      border-radius: var(--radius);
+      overflow: hidden;
+      margin-top: 3rem;
+    }
+    .pricing-badge {
+      background: var(--gold);
+      padding: .78rem 2rem;
+      font-size: .63rem;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--green-deep);
+      font-weight: 600;
+    }
+    .pricing-body { padding: 3rem; }
+    .pricing-name {
+      font-family: 'Lora', serif;
+      font-size: 1.85rem;
+      font-weight: 400;
+      color: var(--cream);
+      margin-bottom: .5rem;
+    }
+    .pricing-desc {
+      font-size: .75rem;
+      letter-spacing: .12em;
+      color: var(--stone);
+      text-transform: uppercase;
+      margin-bottom: 2rem;
+    }
+    .pricing-price {
+      font-family: 'Lora', serif;
+      font-style: italic;
+      font-size: 1.3rem;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      display: inline-block;
+      padding: .52rem 2.2rem;
+      border-radius: 100px;
+      margin-bottom: 2rem;
+    }
+    .pricing-divider {
+      width: 100%;
+      height: 1px;
+      background: rgba(201,168,76,.25);
+      margin-bottom: 2rem;
+    }
+    .pricing-includes {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: .65rem 2rem;
+      text-align: left;
+      margin-bottom: 2.5rem;
+    }
+    .pricing-item {
+      font-size: .83rem;
+      color: var(--stone);
+      line-height: 1.5;
+      padding-left: 1.2rem;
+      position: relative;
+    }
+    .pricing-item::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: .58em;
+      width: 5px;
+      height: 5px;
+      background: var(--gold);
+      border-radius: 50%;
+    }
+    .pricing-note {
+      font-size: .75rem;
+      font-style: italic;
+      color: var(--stone);
+      margin-top: 1.5rem;
+      line-height: 1.65;
+    }
+
+    /* ── CONTACT ──────────────────────────────────────────── */
+    #contact {
+      background: var(--green-deep);
+      padding: 8rem 5vw;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 5rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .contact-h2 {
+      font-family: 'Lora', serif;
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      font-weight: 400;
+      color: var(--cream);
+      line-height: 1.28;
+      margin-bottom: 1rem;
+    }
+    .contact-h2 em { font-style: italic; color: var(--gold); }
+    .contact-body {
+      font-size: .88rem;
+      line-height: 1.85;
+      color: var(--stone);
+      margin-bottom: 1.5rem;
+    }
+    .contact-divider {
+      width: 48px;
+      height: 1px;
+      background: var(--gold);
+      margin-bottom: 2rem;
+    }
+    .contact-info-block { display: flex; flex-direction: column; gap: 1rem; }
+    .contact-info-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+    .contact-info-icon {
+      width: 36px;
+      height: 36px;
+      min-width: 36px;
+      border: 1px solid rgba(201,168,76,.3);
+      background: rgba(201,168,76,.08);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .contact-info-icon svg { width: 14px; height: 14px; fill: var(--gold); }
+    .contact-info-label {
+      font-size: .58rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--stone);
+      display: block;
+      margin-bottom: .15rem;
+    }
+    .contact-info-value { font-size: .88rem; color: var(--cream); }
+    .contact-info-value a { transition: color var(--trans); }
+    .contact-info-value a:hover { color: var(--gold); }
+
+    /* Form */
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .form-group { display: flex; flex-direction: column; gap: .4rem; margin-bottom: 1rem; }
+    .form-group label {
+      font-size: .6rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--stone);
+      font-weight: 500;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      background: rgba(247,242,232,.05);
+      border: 1px solid rgba(201,168,76,.22);
+      border-radius: var(--radius);
+      padding: .85rem 1rem;
+      font-size: .85rem;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 300;
+      color: var(--cream);
+      outline: none;
+      transition: border-color var(--trans);
+      width: 100%;
+      appearance: none;
+    }
+    .form-group select {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23b8a98a'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 1rem center;
+      padding-right: 2.5rem;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus { border-color: rgba(201,168,76,.55); }
+    .form-group select option { background: var(--green-dark); color: var(--cream); }
+    .form-group textarea { min-height: 110px; resize: vertical; }
+    .form-submit {
+      width: 100%;
+      padding: 1rem 2rem;
+      background: var(--gold);
+      color: var(--green-deep);
+      font-size: .78rem;
+      font-weight: 600;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      border: none;
+      border-radius: var(--radius);
+      cursor: pointer;
+      font-family: 'Poppins', sans-serif;
+      transition: background var(--trans), transform var(--trans);
+      margin-top: .5rem;
+    }
+    .form-submit:hover { background: var(--gold-light); transform: translateY(-2px); }
+
+    /* Toast */
+    #toast {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      z-index: 999;
+      background: var(--green-dark);
+      border: 1px solid rgba(201,168,76,.4);
+      border-left: 3px solid var(--gold);
+      padding: 1.25rem 1.75rem;
+      border-radius: var(--radius);
+      box-shadow: 0 16px 48px rgba(0,0,0,.5);
+      transform: translateY(100px);
+      opacity: 0;
+      transition: transform .5s ease, opacity .5s ease;
+      max-width: 340px;
+    }
+    #toast.show { transform: translateY(0); opacity: 1; }
+    .toast-title {
+      font-family: 'Lora', serif;
+      font-size: 1rem;
+      color: var(--gold);
+      margin-bottom: .3rem;
+    }
+    .toast-body { font-size: .8rem; color: var(--stone); line-height: 1.5; }
+
+    /* ── FOOTER ───────────────────────────────────────────── */
+    footer {
+      background: var(--green-deep);
+      border-top: 1px solid rgba(201,168,76,.13);
+      padding: 2.5rem 5vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .footer-brand { font-family: 'Lora', serif; font-size: 1.1rem; }
+    .footer-copy { font-size: .68rem; color: var(--stone); text-align: center; line-height: 1.6; }
+    .footer-links { display: flex; gap: 1.5rem; }
+    .footer-links a {
+      font-size: .68rem;
+      color: var(--stone);
+      transition: color var(--trans);
+    }
+    .footer-links a:hover { color: var(--gold); }
+
+    /* ── ANIMATIONS ───────────────────────────────────────── */
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      25%       { transform: translateX(-6px); }
+      75%       { transform: translateX(6px); }
+    }
+    .field-error { animation: shake .3s ease; border-color: rgba(255,80,80,.5) !important; }
+
+    /* ── RESPONSIVE ───────────────────────────────────────── */
+    @media (max-width: 900px) {
+      .about-grid, .contact-grid, .culture-grid { grid-template-columns: 1fr; gap: 3rem; }
+      .about-badge { right: 1rem; }
+      .culture-accent { display: none; }
+      .courses-grid { grid-template-columns: 1fr; }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .inclusions-grid { grid-template-columns: repeat(2, 1fr); }
+      .about-stats { grid-template-columns: repeat(2, 1fr); gap: 1rem 0; }
+      .guinness-steps { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 768px) {
+      .nav-links, .nav-cta { display: none; }
+      .nav-hamburger { display: flex; }
+      .hero-stats { grid-template-columns: repeat(3, 1fr); }
+      .hero-stat:nth-child(4),
+      .hero-stat:nth-child(5) { border-top: 1px solid rgba(201,168,76,.2); }
+      .pricing-includes { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .hero-stats { grid-template-columns: repeat(2, 1fr); }
+      .form-row { grid-template-columns: 1fr; }
+      .inclusions-grid { grid-template-columns: 1fr; }
+      .gold-band { flex-direction: column; gap: .4rem; }
+      .gold-band-dot { display: none; }
+      .guinness-steps { grid-template-columns: repeat(2, 1fr); }
+      .day {
+        grid-template-columns: 60px 2px 1fr;
+      }
+      .timeline-spine { left: 59px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── NAV ─────────────────────────────────────────────── -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">
+    <span class="logo-shamrock">Shamrock</span><span class="logo-links"> Links</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#itinerary">Itinerary</a></li>
+    <li><a href="#courses">Courses</a></li>
+    <li><a href="#culture">Culture</a></li>
+    <li><a href="#inclusions">Inclusions</a></li>
+    <li><a href="#contact">Enquire</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Book Your Journey</a>
+  <button class="nav-hamburger" id="navHamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ── MOBILE NAV ──────────────────────────────────────── -->
+<div id="mobileNav">
+  <button class="mobile-close" id="mobileClose" aria-label="Close menu">&#215;</button>
+  <a href="#itinerary">Itinerary</a>
+  <a href="#courses">Courses</a>
+  <a href="#culture">Culture</a>
+  <a href="#inclusions">Inclusions</a>
+  <a href="#contact">Enquire</a>
+  <a href="#contact" class="mobile-cta">Book Your Journey</a>
+</div>
+
+<!-- ── HERO ────────────────────────────────────────────── -->
+<section id="hero">
+  <div class="hero-bg">
+    <img src="rospenna_golf.jpg" alt="Rosapenna Golf Links aerial view over Sheephaven Bay" loading="eager"/>
+  </div>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <div class="eyebrow-line"></div>
+      <span class="eyebrow-text">Shamrock Links Presents</span>
+      <div class="eyebrow-line"></div>
+    </div>
+
+    <h1 class="hero-h1">
+      The <em>Ancient Links</em><br>of Ireland
+    </h1>
+
+    <p class="hero-subtitle">
+      North &amp; West Ireland — Where the Wild Atlantic Meets Golf's Oldest Stage
+    </p>
+
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="hero-stat-number">5</span>
+        <span class="hero-stat-label">Nights</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-number">4</span>
+        <span class="hero-stat-label">Rounds</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-number">4</span>
+        <span class="hero-stat-label">Courses</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-number">All</span>
+        <span class="hero-stat-label">Inclusive</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-number">1</span>
+        <span class="hero-stat-label">Lifetime</span>
+      </div>
+    </div>
+
+    <div class="hero-actions">
+      <a href="#itinerary" class="btn-gold">Explore the Journey</a>
+      <a href="#contact" class="btn-ghost">Request a Brochure</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span class="hero-scroll-label">Scroll</span>
+    <div class="hero-scroll-line"></div>
+  </div>
+</section>
+
+<!-- ── GOLD BAND ───────────────────────────────────────── -->
+<div class="gold-band">
+  <span class="gold-band-item">Luxury Wild Atlantic Way Accommodation</span>
+  <div class="gold-band-dot"></div>
+  <span class="gold-band-item">Private Chauffeured Coach Throughout</span>
+  <div class="gold-band-dot"></div>
+  <span class="gold-band-item">Dedicated Irish Host</span>
+  <div class="gold-band-dot"></div>
+  <span class="gold-band-item">Pre-Booked Tee Times Guaranteed</span>
+</div>
+
+<!-- ── ABOUT ───────────────────────────────────────────── -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-image-wrap reveal">
+      <img src="portsalon_golf.jpg" alt="Portsalon Golf Club with Ballymastocker Bay behind" loading="lazy"/>
+      <div class="about-badge">
+        <span class="about-badge-num">5</span>
+        <span class="about-badge-text">Nights on the Wild Atlantic Way</span>
+      </div>
+    </div>
+
+    <div class="reveal reveal-delay-1">
+      <span class="section-tag">The Experience</span>
+      <h2 class="about-h2">Where Ancient Ireland Meets <em>World-Class Golf</em></h2>
+      <div class="about-divider" style="width:48px;height:1px;background:var(--gold);margin:1.4rem 0;"></div>
+      <div class="about-body">
+        <p>Shamrock Links was built on one conviction: that Ireland's ancient links deserve to be experienced properly — not rushed, not diluted, but savoured in full, with every detail considered.</p>
+        <p>Our signature journey takes small groups of discerning golfers from the manicured parklands of Kildare to the raw, windswept links of Donegal's Wild Atlantic coast. Four of Ireland's greatest courses. Five nights of luxury accommodation. One dedicated Irish host who knows every shortcut, every story, and every pub where the music is real.</p>
+        <p>We handle everything — transfers, tee times, accommodation, the Guinness Storehouse — so you arrive at each first tee with nothing on your mind but the game. This is Ireland, properly done.</p>
+      </div>
+
+      <div class="about-stats">
+        <div class="about-stat">
+          <span class="about-stat-num">1891</span>
+          <span class="about-stat-label">Year Portsalon Founded</span>
+        </div>
+        <div class="about-stat">
+          <span class="about-stat-num">1905</span>
+          <span class="about-stat-label">Year Nairne Portnoo Founded</span>
+        </div>
+        <div class="about-stat">
+          <span class="about-stat-num">3×</span>
+          <span class="about-stat-label">Irish Open Hosted at Carton House</span>
+        </div>
+        <div class="about-stat">
+          <span class="about-stat-num">Top 25</span>
+          <span class="about-stat-label">Portsalon, Golf Digest Ireland</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ITINERARY ───────────────────────────────────────── -->
+<section id="itinerary">
+  <div class="itinerary-inner">
+    <div class="section-header reveal">
+      <span class="section-tag">Day by Day</span>
+      <h2 class="section-h2">Your Journey <em>Unfolded</em></h2>
+      <div class="divider center"></div>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-spine"></div>
+
+      <!-- Day 01 -->
+      <div class="day">
+        <div class="day-left">
+          <span class="day-label">Day</span>
+          <span class="day-number">01</span>
+        </div>
+        <div class="day-spine"><div class="day-dot"></div></div>
+        <div class="day-content">
+          <span class="day-subtitle">Carton House, County Kildare</span>
+          <h3 class="day-title">Arrival &amp; First Tee — Kildare</h3>
+          <p class="day-desc">Your journey begins as you're welcomed at Dublin Airport by your dedicated Irish host and whisked south to the magnificent Carton House Estate in County Kildare. After settling into your luxury accommodation, take your first steps on Irish turf with an evening round on the Montgomerie Course — an inland links set across 1,100 rolling acres. The stage is set.</p>
+          <div class="day-tags">
+            <span class="day-tag">Parkland</span>
+            <span class="day-tag">5-Star Hotel</span>
+            <span class="day-tag">Evening Round</span>
+          </div>
+          <div class="day-image">
+            <img src="carton_house.webp" alt="Carton House Golf Club, County Kildare" loading="lazy"/>
+          </div>
+        </div>
+      </div>
+
+      <!-- Day 02 -->
+      <div class="day">
+        <div class="day-left">
+          <span class="day-label">Day</span>
+          <span class="day-number">02</span>
+        </div>
+        <div class="day-spine"><div class="day-dot"></div></div>
+        <div class="day-content">
+          <span class="day-subtitle">Journey to the Wild Atlantic Way</span>
+          <h3 class="day-title">The Road North</h3>
+          <p class="day-desc">Today's journey is the journey itself. Your private chauffeured coach sweeps northwest, trading the lush plains of Leinster for the rugged grandeur of the Wild Atlantic Way. Along the route, your Irish host reveals stories of Celtic mythology, ancient passage tombs, and the raw beauty of the northwest. Donegal awaits — wilder and more magnificent than anything you've imagined.</p>
+          <div class="day-tags">
+            <span class="day-tag">Scenic Drive</span>
+            <span class="day-tag">Wild Atlantic Way</span>
+            <span class="day-tag">Donegal Bound</span>
+          </div>
+          <div class="day-image">
+            <img src="wild_atlantic_way.jpg" alt="Wild Atlantic Way coastal road, Donegal" loading="lazy"/>
+          </div>
+        </div>
+      </div>
+
+      <!-- Day 03 -->
+      <div class="day">
+        <div class="day-left">
+          <span class="day-label">Day</span>
+          <span class="day-number">03</span>
+        </div>
+        <div class="day-spine"><div class="day-dot"></div></div>
+        <div class="day-content">
+          <span class="day-subtitle">Portsalon Golf Club, Fanad Peninsula</span>
+          <h3 class="day-title">Donegal Links — Round One</h3>
+          <p class="day-desc">Your first encounter with authentic links golf. Perched above Lough Swilly with Ballymastocker Bay — voted the world's second most beautiful beach — stretching below, Portsalon is golf as nature intended it. Founded in 1891, redesigned by Paul McGinley himself, the course is every bit as thrilling as the scenery. The 2nd hole above the lough is one of the most photographed in Ireland.</p>
+          <div class="day-tags">
+            <span class="day-tag">Links Golf</span>
+            <span class="day-tag">Ballymastocker Bay</span>
+            <span class="day-tag">Fanad Peninsula</span>
+          </div>
+          <div class="day-image">
+            <img src="portsalon_golf.jpg" alt="Portsalon Golf Club overlooking Ballymastocker Bay" loading="lazy"/>
+          </div>
+        </div>
+      </div>
+
+      <!-- Day 04 -->
+      <div class="day">
+        <div class="day-left">
+          <span class="day-label">Day</span>
+          <span class="day-number">04</span>
+        </div>
+        <div class="day-spine"><div class="day-dot"></div></div>
+        <div class="day-content">
+          <span class="day-subtitle">Rosapenna Golf Links, Sheephaven Bay</span>
+          <h3 class="day-title">Donegal Links — Round Two</h3>
+          <p class="day-desc">Sandy Hills at Rosapenna represents modern links design at its most breathtaking. Pat Ruddy's masterpiece rises from dunes thirty feet above the fairways, with Sheephaven Bay glittering below on every turn. Old Tom Morris walked these same grounds in 1891. Today, you play them — on a course rated among Europe's finest modern links.</p>
+          <div class="day-tags">
+            <span class="day-tag">Links Golf</span>
+            <span class="day-tag">Sandy Hills</span>
+            <span class="day-tag">Sheephaven Bay</span>
+          </div>
+          <div class="day-image">
+            <img src="rospenna_golf.jpg" alt="Rosapenna Golf Links, Sheephaven Bay, Donegal" loading="lazy"/>
+          </div>
+        </div>
+      </div>
+
+      <!-- Day 05 -->
+      <div class="day">
+        <div class="day-left">
+          <span class="day-label">Day</span>
+          <span class="day-number">05</span>
+        </div>
+        <div class="day-spine"><div class="day-dot"></div></div>
+        <div class="day-content">
+          <span class="day-subtitle">Nairne Portnoo Golf Links, Donegal Bay</span>
+          <h3 class="day-title">Donegal's Hidden Gem</h3>
+          <p class="day-desc">Gil Hanse and Jim Wagner — the team behind Winged Foot and Merion — came to Portnoo in 2018 and created something extraordinary. Overlooking Inishkeel Island and Donegal Bay, with the Slieve League cliffs visible on the horizon, Golf Digest called it "a renovation masterclass." One of the most exciting golfing experiences on the planet, on a course the world is only beginning to discover.</p>
+          <div class="day-tags">
+            <span class="day-tag">Links Golf</span>
+            <span class="day-tag">Donegal Bay</span>
+            <span class="day-tag">Slieve League</span>
+          </div>
+          <div class="day-image">
+            <img src="nairne_portnoo.jpg" alt="Nairne Portnoo Golf Links overlooking Donegal Bay" loading="lazy"/>
+          </div>
+        </div>
+      </div>
+
+      <!-- Day 06 -->
+      <div class="day">
+        <div class="day-left">
+          <span class="day-label">Day</span>
+          <span class="day-number">06</span>
+        </div>
+        <div class="day-spine"><div class="day-dot"></div></div>
+        <div class="day-content">
+          <span class="day-subtitle">Dublin City &amp; The Guinness Storehouse</span>
+          <h3 class="day-title">The Grand Finale</h3>
+          <p class="day-desc">Your final morning in Ireland, and what a finale. A morning at leisure in Dublin city — the cobblestones of Temple Bar, the buskers of Grafton Street — before the centrepiece: the Guinness Storehouse. Pour your own perfect pint in the Gravity Bar seven floors above the city skyline, and raise a glass to the round you'll never forget. Sláinte.</p>
+          <div class="day-tags">
+            <span class="day-tag">Guinness Storehouse</span>
+            <span class="day-tag">Dublin City</span>
+            <span class="day-tag">Temple Bar</span>
+          </div>
+          <div class="day-image">
+            <img src="temple_bar.jpg" alt="Temple Bar, Dublin City" loading="lazy"/>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /.timeline -->
+  </div>
+</section>
+
+<!-- ── COURSES ──────────────────────────────────────────── -->
+<section id="courses">
+  <div class="section-header reveal">
+    <span class="section-tag">The Courses</span>
+    <h2 class="section-h2">Four Links, <em>Four Legends</em></h2>
+    <div class="divider center"></div>
+  </div>
+
+  <div class="courses-grid">
+
+    <!-- Carton House -->
+    <div class="course-card reveal">
+      <div class="course-border-left"></div>
+      <div class="course-image-wrap">
+        <img src="carton_house.webp" alt="Carton House Golf Club" loading="lazy"/>
+      </div>
+      <div class="course-body">
+        <div class="course-number">01</div>
+        <div class="course-name">Carton House</div>
+        <div class="course-location">County Kildare, Leinster</div>
+        <div class="course-meta">Parkland &nbsp;·&nbsp; Championship &nbsp;·&nbsp; 5-Star Estate</div>
+        <p class="course-desc">Three-time Irish Open host. Home of Golf Ireland's National Academy. Two championship courses — the Montgomerie (inland links) and O'Meara (parkland) — set across 1,100 acres. A luxury 5-star hotel anchors the estate. The finest opening act imaginable.</p>
+      </div>
+    </div>
+
+    <!-- Portsalon -->
+    <div class="course-card reveal reveal-delay-1">
+      <div class="course-border-left"></div>
+      <div class="course-image-wrap">
+        <img src="portsalon_golf.jpg" alt="Portsalon Golf Club, Fanad Peninsula" loading="lazy"/>
+      </div>
+      <div class="course-body">
+        <div class="course-number">02</div>
+        <div class="course-name">Portsalon Golf Club</div>
+        <div class="course-location">Fanad Peninsula, County Donegal</div>
+        <div class="course-meta">Links &nbsp;·&nbsp; Est. 1891 &nbsp;·&nbsp; Top 25 Ireland</div>
+        <p class="course-desc">Founding member of the Golfing Union of Ireland — the oldest golf union in the world. Top 25 Ireland, Golf Digest. Redesigned by Pat Ruddy and Paul McGinley (2014 Ryder Cup captain). The 2nd hole above Ballymastocker Bay is one of the most photographed in Ireland.</p>
+      </div>
+    </div>
+
+    <!-- Rosapenna -->
+    <div class="course-card reveal">
+      <div class="course-border-left"></div>
+      <div class="course-image-wrap">
+        <img src="rospenna_golf.jpg" alt="Rosapenna Golf Links, Sheephaven Bay" loading="lazy"/>
+      </div>
+      <div class="course-body">
+        <div class="course-number">03</div>
+        <div class="course-name">Rosapenna Golf Links</div>
+        <div class="course-location">Sheephaven Bay, County Donegal</div>
+        <div class="course-meta">Links &nbsp;·&nbsp; Est. 1891 &nbsp;·&nbsp; Sandy Hills</div>
+        <p class="course-desc">An original Old Tom Morris layout. The Sandy Hills companion course by Pat Ruddy is rated among Europe's finest modern links. Dunes rise thirty feet above the fairways. Below, Sheephaven Bay and the Wild Atlantic Way stretch to the horizon.</p>
+      </div>
+    </div>
+
+    <!-- Nairne Portnoo -->
+    <div class="course-card reveal reveal-delay-1">
+      <div class="course-border-left"></div>
+      <div class="course-image-wrap">
+        <img src="nairne_portnoo.jpg" alt="Nairne Portnoo Golf Links, Donegal Bay" loading="lazy"/>
+      </div>
+      <div class="course-body">
+        <div class="course-number">04</div>
+        <div class="course-name">Nairne Portnoo</div>
+        <div class="course-location">Portnoo, County Donegal</div>
+        <div class="course-meta">Links &nbsp;·&nbsp; Est. 1905 &nbsp;·&nbsp; Hanse &amp; Wagner</div>
+        <p class="course-desc">Redesigned 2018 by Gil Hanse &amp; Jim Wagner — also behind Winged Foot and Merion. Golf Digest: "a renovation masterclass." Overlooks Inishkeel Island and Donegal Bay. The Slieve League cliffs, highest accessible sea cliffs in Europe, are visible from the fairways.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── CULTURE ──────────────────────────────────────────── -->
+<section id="culture">
+  <div class="culture-grid">
+
+    <div class="reveal">
+      <span class="section-tag">Beyond the Fairways</span>
+      <h2 class="culture-h2">Ancient Ireland Awaits at <em>Every Turn</em></h2>
+      <p class="culture-intro">The golf is extraordinary. But Ireland is the reason you won't stop talking about this trip for the rest of your life.</p>
+
+      <div class="culture-pillars">
+        <div class="culture-pillar">
+          <span class="culture-pillar-num">I</span>
+          <div>
+            <div class="culture-pillar-title">Celtic Heritage &amp; Ancient History</div>
+            <p class="culture-pillar-desc">Ireland's landscape is alive with 5,000 years of history. En route to Donegal, your host reveals ancient passage tombs, Celtic high crosses, and the stories that shaped a nation.</p>
+          </div>
+        </div>
+        <div class="culture-pillar">
+          <span class="culture-pillar-num">II</span>
+          <div>
+            <div class="culture-pillar-title">The Wild Atlantic Way</div>
+            <p class="culture-pillar-desc">Europe's longest coastal route runs 2,500km along Ireland's western seaboard. Our journey takes you through its most dramatic and unspoiled stretches — County Donegal at its wildest.</p>
+          </div>
+        </div>
+        <div class="culture-pillar">
+          <span class="culture-pillar-num">III</span>
+          <div>
+            <div class="culture-pillar-title">Local Pub Culture &amp; The Craic</div>
+            <p class="culture-pillar-desc">There are pubs, and then there are Irish pubs. Your host knows the ones where the trad session starts at nine and the locals still buy the rounds. The craic is a destination in itself.</p>
+          </div>
+        </div>
+        <div class="culture-pillar">
+          <span class="culture-pillar-num">IV</span>
+          <div>
+            <div class="culture-pillar-title">Dublin — The Living City</div>
+            <p class="culture-pillar-desc">Your grand finale. Temple Bar's cobblestones, Grafton Street's buskers, and the Gravity Bar view over a city that's been welcoming travellers for a thousand years.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="culture-images reveal reveal-delay-1">
+      <div class="culture-main">
+        <img src="wild_atlantic_way.jpg" alt="Wild Atlantic Way, Donegal coast" loading="lazy"/>
+      </div>
+      <div class="culture-accent">
+        <img src="temple_bar.jpg" alt="Temple Bar, Dublin" loading="lazy"/>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── GUINNESS ─────────────────────────────────────────── -->
+<section id="guinness">
+  <div class="guinness-rule"></div>
+  <div class="guinness-bg">
+    <img src="guiness_storehouse.jpg" alt="Guinness Storehouse, Dublin" loading="lazy"/>
+  </div>
+
+  <div class="guinness-content reveal">
+    <div class="guinness-shamrock">♣</div>
+    <h2 class="guinness-h2">The Art of <em>the Perfect Pint</em></h2>
+    <p class="guinness-body">On your final evening in Ireland, the Guinness Storehouse opens its doors to an experience that has become as much a part of the Irish story as the links themselves.<br><br>From the original 1759 lease to the gravity-defying views of the Gravity Bar, pour your own perfect pint seven floors above the city. It is, without question, worth the wait.</p>
+
+    <blockquote class="guinness-quote">
+      "He that drinks well, sleeps well. He that sleeps well, sins not."<br>
+      <small style="font-size:.8em;opacity:.75;">— Old Irish Proverb</small>
+    </blockquote>
+
+    <div class="guinness-steps">
+      <div>
+        <span class="guinness-step-num">1</span>
+        <span class="guinness-step-label">Tilt the Glass</span>
+      </div>
+      <div>
+        <span class="guinness-step-num">2</span>
+        <span class="guinness-step-label">Pour to ¾</span>
+      </div>
+      <div>
+        <span class="guinness-step-num">3</span>
+        <span class="guinness-step-label">Wait 119s</span>
+      </div>
+      <div>
+        <span class="guinness-step-num">4</span>
+        <span class="guinness-step-label">Top &amp; Serve</span>
+      </div>
+    </div>
+
+    <a href="#contact" class="btn-gold">Begin Your Journey</a>
+  </div>
+</section>
+
+<!-- ── INCLUSIONS ───────────────────────────────────────── -->
+<section id="inclusions">
+  <div class="section-header reveal">
+    <span class="section-tag">What's Included</span>
+    <h2 class="section-h2">Everything <em>Handled</em></h2>
+    <div class="divider center"></div>
+  </div>
+
+  <div class="inclusions-grid">
+    <div class="inclusion-cell reveal">
+      <div class="inclusion-icon">✦</div>
+      <div class="inclusion-title">Airport Transfers</div>
+      <p class="inclusion-body">Private, door-to-door service from arrival to final departure — seamless from the first moment.</p>
+    </div>
+    <div class="inclusion-cell reveal reveal-delay-1">
+      <div class="inclusion-icon">✦</div>
+      <div class="inclusion-title">Dedicated Irish Host</div>
+      <p class="inclusion-body">Your guide, storyteller, and local expert throughout the entire journey. The trip within the trip.</p>
+    </div>
+    <div class="inclusion-cell reveal reveal-delay-2">
+      <div class="inclusion-icon">✦</div>
+      <div class="inclusion-title">Luxury Accommodation</div>
+      <p class="inclusion-body">Handpicked hotels and estates — properties chosen to match the quality of the courses.</p>
+    </div>
+    <div class="inclusion-cell reveal reveal-delay-3">
+      <div class="inclusion-icon">✦</div>
+      <div class="inclusion-title">Guinness Storehouse</div>
+      <p class="inclusion-body">The iconic Dublin experience, fully included. Pour your own pint in the Gravity Bar, seven floors above the city.</p>
+    </div>
+    <div class="inclusion-cell reveal">
+      <div class="inclusion-icon">✦</div>
+      <div class="inclusion-title">All 4 Green Fees</div>
+      <p class="inclusion-body">Pre-booked tee times guaranteed at every course on the itinerary. No surprises, no queues.</p>
+    </div>
+    <div class="inclusion-cell reveal reveal-delay-1">
+      <div class="inclusion-icon">✦</div>
+      <div class="inclusion-title">Private Coach</div>
+      <p class="inclusion-body">Luxury chauffeured transport throughout — no driving, no map-reading. Just discovering Ireland.</p>
+    </div>
+    <div class="inclusion-cell reveal reveal-delay-2">
+      <div class="inclusion-icon">✦</div>
+      <div class="inclusion-title">24/7 Concierge</div>
+      <p class="inclusion-body">Every detail handled, every request attended to, around the clock. We're always on call.</p>
+    </div>
+    <div class="inclusion-cell reveal reveal-delay-3">
+      <div class="inclusion-icon">✦</div>
+      <div class="inclusion-title">Cultural Experiences</div>
+      <p class="inclusion-body">Curated moments beyond the fairways — ancient history, traditional music, and the real Ireland.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ─────────────────────────────────────── -->
+<section id="testimonials">
+  <div class="section-header reveal">
+    <span class="section-tag">What Golfers Say</span>
+    <h2 class="section-h2">Stories From <em>the Fairway</em></h2>
+    <div class="divider center"></div>
+  </div>
+
+  <div class="testimonials-grid">
+
+    <div class="testimonial-card reveal">
+      <div class="t-quote-mark">"</div>
+      <div class="t-stars">★★★★★</div>
+      <p class="t-text">"I've played Pebble Beach, Bandon Dunes, Pinehurst. Nothing prepared me for standing on the first tee at Nairne Portnoo with the Atlantic below me and the whole of Donegal stretching behind. I cried a little. I'm not ashamed."</p>
+      <div class="t-name">Robert M.</div>
+      <div class="t-detail">Atlanta, GA &nbsp;·&nbsp; Handicap 8</div>
+    </div>
+
+    <div class="testimonial-card reveal reveal-delay-1">
+      <div class="t-quote-mark">"</div>
+      <div class="t-stars">★★★★★</div>
+      <p class="t-text">"Our host Seamus was the trip. He knew every local, every shortcut, every pub where the real music happened. Golf was the excuse. Ireland was the reason."</p>
+      <div class="t-name">Tom &amp; Carol B.</div>
+      <div class="t-detail">Chicago, IL &nbsp;·&nbsp; Group of 10</div>
+    </div>
+
+    <div class="testimonial-card reveal reveal-delay-2">
+      <div class="t-quote-mark">"</div>
+      <div class="t-stars">★★★★★</div>
+      <p class="t-text">"Standing in the Gravity Bar with a pint I'd poured myself, looking out over Dublin in the evening light — I genuinely didn't want to get on that plane. Already booked for next year."</p>
+      <div class="t-name">James K.</div>
+      <div class="t-detail">Houston, TX &nbsp;·&nbsp; Handicap 14</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── PRICING ──────────────────────────────────────────── -->
+<section id="pricing">
+  <div class="pricing-inner reveal">
+    <span class="section-tag" style="text-align:center;display:block;">Investment</span>
+    <h2 class="section-h2">The Signature <em>Package</em></h2>
+    <div class="divider center"></div>
+
+    <div class="pricing-card">
+      <div class="pricing-badge">Signature Package — 2025 / 2026</div>
+      <div class="pricing-body">
+        <div class="pricing-name">The Ancient Links — North &amp; West Ireland</div>
+        <div class="pricing-desc">5 Nights &nbsp;·&nbsp; 4 Rounds &nbsp;·&nbsp; Fully All-Inclusive &nbsp;·&nbsp; Departing US Hubs</div>
+        <div class="pricing-price">Price on Request</div>
+        <div class="pricing-divider"></div>
+
+        <div class="pricing-includes">
+          <div class="pricing-item">Return airport transfers</div>
+          <div class="pricing-item">All 4 green fees (pre-booked)</div>
+          <div class="pricing-item">5 nights luxury accommodation</div>
+          <div class="pricing-item">Private chauffeured coach throughout</div>
+          <div class="pricing-item">Dedicated Irish host</div>
+          <div class="pricing-item">Guinness Storehouse experience</div>
+          <div class="pricing-item">24/7 concierge support</div>
+          <div class="pricing-item">All cultural experiences</div>
+          <div class="pricing-item">Pre-arrival planning &amp; itinerary</div>
+        </div>
+
+        <a href="#contact" class="btn-gold">Enquire &amp; Reserve Your Place</a>
+        <p class="pricing-note">Groups of 8–16. Solo and custom pricing on request. International flights not included.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ──────────────────────────────────────────── -->
+<section id="contact">
+  <div class="contact-grid">
+
+    <div class="reveal">
+      <span class="section-tag">Get in Touch</span>
+      <h2 class="contact-h2">Begin Your <em>Irish Journey</em></h2>
+      <p class="contact-body">Every great Irish journey begins with a conversation. Tell us about your group, your travel window, and your dream round — and we'll build the experience around you.</p>
+      <div class="contact-divider"></div>
+
+      <div class="contact-info-block">
+        <div class="contact-info-row">
+          <div class="contact-info-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          </div>
+          <div>
+            <span class="contact-info-label">Based In</span>
+            <div class="contact-info-value">Dublin, Ireland</div>
+          </div>
+        </div>
+        <div class="contact-info-row">
+          <div class="contact-info-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </div>
+          <div>
+            <span class="contact-info-label">Email</span>
+            <div class="contact-info-value"><a href="mailto:hello@shamrocklinks.ie">hello@shamrocklinks.ie</a></div>
+          </div>
+        </div>
+        <div class="contact-info-row">
+          <div class="contact-info-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          </div>
+          <div>
+            <span class="contact-info-label">Phone</span>
+            <div class="contact-info-value"><a href="tel:+35310000000">+353 1 XXX XXXX</a></div>
+          </div>
+        </div>
+        <div class="contact-info-row">
+          <div class="contact-info-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          </div>
+          <div>
+            <span class="contact-info-label">US Toll-Free</span>
+            <div class="contact-info-value"><a href="tel:+18000000000">1-800-XXX-XXXX</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal reveal-delay-1">
+      <form id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName" name="firstName" placeholder="John" required/>
+          </div>
+          <div class="form-group">
+            <label for="lastName">Last Name</label>
+            <input type="text" id="lastName" name="lastName" placeholder="Smith" required/>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@email.com" required/>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000"/>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="groupSize">Group Size</label>
+            <select id="groupSize" name="groupSize" required>
+              <option value="" disabled selected>Select group size</option>
+              <option value="2">2 golfers</option>
+              <option value="4">4 golfers</option>
+              <option value="6">6 golfers</option>
+              <option value="8">8 golfers</option>
+              <option value="10">10 golfers</option>
+              <option value="12">12 golfers</option>
+              <option value="14">14 golfers</option>
+              <option value="16">16 golfers</option>
+              <option value="custom">Custom / enquire</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="travelMonth">Preferred Travel Month</label>
+            <select id="travelMonth" name="travelMonth" required>
+              <option value="" disabled selected>Select month</option>
+              <option>April 2025</option>
+              <option>May 2025</option>
+              <option>June 2025</option>
+              <option>July 2025</option>
+              <option>August 2025</option>
+              <option>September 2025</option>
+              <option>October 2025</option>
+              <option>April 2026</option>
+              <option>May 2026</option>
+              <option>June 2026</option>
+              <option>July 2026</option>
+              <option>August 2026</option>
+              <option>September 2026</option>
+              <option>October 2026</option>
+              <option>Flexible / Open</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="location">US State / City</label>
+          <input type="text" id="location" name="location" placeholder="e.g. Atlanta, GA" required/>
+        </div>
+        <div class="form-group">
+          <label for="notes">Anything Else We Should Know?</label>
+          <textarea id="notes" name="notes" placeholder="Handicaps, special requests, golf bucket list courses…"></textarea>
+        </div>
+        <button type="submit" class="form-submit">Send My Enquiry — Sláinte!</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── FOOTER ───────────────────────────────────────────── -->
+<footer>
+  <a href="#hero" class="footer-brand">
+    <span class="logo-shamrock">Shamrock</span><span class="logo-links"> Links</span>
+  </a>
+  <div class="footer-copy">
+    © 2025 Shamrock Links. Premium Irish Golf Tours. Dublin, Ireland.
+  </div>
+  <div class="footer-links">
+    <a href="#">Privacy</a>
+    <a href="#">Terms</a>
+    <a href="#contact">Contact</a>
+  </div>
+</footer>
+
+<!-- ── TOAST ────────────────────────────────────────────── -->
+<div id="toast">
+  <div class="toast-title">Sláinte! ☘</div>
+  <div class="toast-body">We'll be in touch within 24 hours.</div>
+</div>
+
+<script>
+  // 1. Nav scroll effect
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  // 2. Mobile nav
+  const navHamburger = document.getElementById('navHamburger');
+  const mobileNav    = document.getElementById('mobileNav');
+  const mobileClose  = document.getElementById('mobileClose');
+
+  navHamburger.addEventListener('click', () => mobileNav.classList.add('open'));
+  mobileClose.addEventListener('click',  () => mobileNav.classList.remove('open'));
+  mobileNav.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => mobileNav.classList.remove('open'));
+  });
+
+  // 3. Scroll-triggered animations (.reveal + .day)
+  const observer = new IntersectionObserver(
+    entries => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }),
+    { threshold: 0.1 }
+  );
+  document.querySelectorAll('.reveal, .day').forEach(el => observer.observe(el));
+
+  // 4. Form toast
+  const form  = document.getElementById('contactForm');
+  const toast = document.getElementById('toast');
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    let valid = true;
+
+    form.querySelectorAll('[required]').forEach(field => {
+      if (!field.value.trim()) {
+        field.classList.add('field-error');
+        field.addEventListener('animationend', () => field.classList.remove('field-error'), { once: true });
+        valid = false;
+      }
+    });
+
+    if (!valid) return;
+
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 4000);
+    form.reset();
+  });
+</script>
+</body>
+</html>
